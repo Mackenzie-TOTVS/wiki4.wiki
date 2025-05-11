@@ -3,9 +3,9 @@
 <img width="511" alt="Captura de Tela 2025-05-11 às 14 45 06" src="https://github.com/user-attachments/assets/0977f889-1bd6-4a73-80ff-1b602a3190aa" />
 
 ---
-Diagrama de sequência de projeto do caso de uso principal do sistema.
+#Diagrama de sequência de projeto do caso de uso principal do sistema.
 
-#
+
 
 <img width="645" alt="Captura de Tela 2025-05-11 às 14 42 26" src="https://github.com/user-attachments/assets/10bede94-2ced-4944-a678-72693a745e4e" />
 
